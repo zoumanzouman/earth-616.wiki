@@ -47,7 +47,7 @@ We reduced the scope of the project and focused on building a Facilities Directo
 **Challenge**
 The admin authorization page was one of the most critical features since it allowed admins to log in and manage the directory. We faced challenges in securely implementing the login functionality and protecting the admin dashboard using JWT tokens.
 **Solution**
-We implemented JWT-based authentication using FastAPI’s OAuth2PasswordBearer and JWT libraries. Admins log in using their credentials, and if successful, a JWT token is returned. This token is then used to grant access to the admin dashboard, ensuring that only authorized users can make changes.
+We implemented JWT-based authentication using FastAPI’s OAuth2PasswordBearer and JWT libraries. Admins log in using their credentials, and if successful, a JWT token is returned. This token is then used to grant access to the admin dashboard, ensuring that only authorized users can make changes. However we have not completed the administration panel, and are intending to continue working on that. The login page has been set up. 
 
 ### 3. Search Suggestion Implementation
 **Challenge**
@@ -107,6 +107,7 @@ This project was an excellent learning opportunity for our team, allowing us to 
 * Expand Categories: Add more categories or subcategories for facilities.
 * User Reviews: Enable users to leave reviews for facilities, potentially with a rating system.
 * API Integration: Fetch live data from external sources such as Google Places or other APIs to keep the directory updated.
+* Admin Panel: While a login page has been set-up, the authorization process is not yet complete. 
 
 ## GitHub Commit History
 * Initial Commit - Set up FastAPI project and initialized database models.
